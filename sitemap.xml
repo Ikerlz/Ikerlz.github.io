@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ikerlz.github.io/publication/panel-group-selection/</loc>
+    <lastmod>2026-12-03T00:00:00+09:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://ikerlz.github.io/categories/</loc>
     <lastmod>2024-05-12T00:39:27+08:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -75,7 +79,7 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://ikerlz.github.io/publication-type/2/</loc>
-    <lastmod>2024-01-27T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://ikerlz.github.io/publication/dsar/</loc>
@@ -83,11 +87,11 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://ikerlz.github.io/publication_types/</loc>
-    <lastmod>2024-01-27T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://ikerlz.github.io/publication/</loc>
-    <lastmod>2024-01-27T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-03T00:00:00+09:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://ikerlz.github.io/category/causal-inference/</loc>
