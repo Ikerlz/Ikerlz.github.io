@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>paper-conference | Zhe Li</title>
+    <link>https://ikerlz.github.io/publication-type/paper-conference/</link>
+      <atom:link href="https://ikerlz.github.io/publication-type/paper-conference/index.xml" rel="self" type="application/rss+xml" />
+    <description>paper-conference</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 15 Jun 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://ikerlz.github.io/media/icon_hu9ccd2acdcd774e20fa34966445b706a8_6997380_512x512_fill_lanczos_center_3.png</url>
+      <title>paper-conference</title>
+      <link>https://ikerlz.github.io/publication-type/paper-conference/</link>
+    </image>
+    
+    <item>
+      <title>High Resolution Image Classification with Rich Text Information Based on Graph Convolution Neural Network</title>
+      <link>https://ikerlz.github.io/publication/pakdd-image-classification/</link>
+      <pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://ikerlz.github.io/publication/pakdd-image-classification/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
